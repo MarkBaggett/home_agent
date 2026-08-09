@@ -1,0 +1,23 @@
+{
+  "controllers": [
+    "lo127001@gmail.com",
+    "emailthebaggetts@gmail.com"
+  ],
+  "accounts": [
+    {
+      "id": "personal",
+      "email": "you@gmail.com",
+      "role": "readonly"
+    },
+    {
+      "id": "family",
+      "email": "family@gmail.com",
+      "role": "readonly"
+    },
+    {
+      "id": "agent",
+      "email": "home-agent@gmail.com",
+      "role": "agent_mailbox"
+    }
+  ]
+}

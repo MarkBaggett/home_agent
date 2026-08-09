@@ -1,0 +1,23 @@
+{
+  "accounts": [
+    {
+      "id": "MarkLo127",
+      "email": "lo127001@gmail.com",
+      "role": "readonly"
+    },
+    {
+      "id": "Familyspam",
+      "email": "emailthebaggetts@gmail.com",
+      "role": "readonly"
+    },
+    {
+      "id": "Agent",
+      "email": "agentfothergill@gmail.com",
+      "role": "agent_mailbox"
+    }
+  ],
+  "controllers": [
+    "lo127001@gmail.com",
+    "emailthebaggetts@gmail.com"
+  ]
+}
